@@ -4,15 +4,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/1xxWvn143L4B81Qhc">
+<a href="https://share.google/5KfBJS5dtUn7uvvyl">
   <img src="https://img.shields.io/badge/🎮_PLAY_NOW-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/1xxWvn143L4B81Qhc">
+<a href="https://share.google/5KfBJS5dtUn7uvvyl">
   <img src="https://img.shields.io/badge/🔗_MIRROR_LINK-00e5ff?style=for-the-badge&logo=cloudflare&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/1xxWvn143L4B81Qhc">
+<a href="https://share.google/5KfBJS5dtUn7uvvyl">
   <img src="https://img.shields.io/badge/📖_SURVIVAL_GUIDE-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -184,7 +184,7 @@ Yes. Our site contains no .exe files, no malware, and no tracking scripts. It ru
 
 <div align="center">
 
-<a href="https://share.google/1xxWvn143L4B81Qhc">
+<a href="https://share.google/5KfBJS5dtUn7uvvyl">
   <img src="https://img.shields.io/badge/⬇️_START_PLAYING-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white" height="55" />
 </a>
 
